@@ -44,28 +44,28 @@ function App() {
             <input type="text"  name='name' id='name'
             value={name}
             onChange={(e)=>setName(e.target.value)}
-            placeholder='Jhon' className='border border-gray-300 rounded p-2'/>
+            placeholder='e.g. MS Dhoni' className='border border-gray-300 rounded p-2'   required/>
           </div>
           <div className='flex flex-col'>
             <label htmlFor="age">Age</label>
             <input type="number"  name='age' id='age' 
              value={age}
             onChange={(e)=>setAge(e.target.value)}
-            placeholder='18' className='border border-gray-300 rounded p-2'/>
+            placeholder='e.g. 14' className='border border-gray-300 rounded p-2'   required/>
           </div>
           <div className='flex flex-col'>
             <label htmlFor="grade">Grade</label>
             <select name="grade" id="grade"
              value={grade}
             onChange={(e)=>setGrade(e.target.value)}
-            placeholder="Select grade" className='border border-gray-300 rounded p-2'>
+            placeholder="Select grade" className='border border-gray-300 rounded p-2'   required>
               <option value="" selected disabled>Select grade</option>
-              <option value="A">A</option>
-              <option value="B">B</option>
-              <option value="C">C</option>
-              <option value="D">D</option>
-              <option value="E">E</option>
-              <option value="F">F</option>
+              <option value="5">Class 5</option>
+              <option value="6">Class 6</option>
+              <option value="7">Class 7</option>
+              <option value="8">Class 8</option>
+              <option value="9">Class 9</option>
+              <option value="10">Class 10</option>
             </select>
             
           </div>
